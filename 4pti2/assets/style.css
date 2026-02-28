@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background: #f5f7fa ;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.header{
+    height: 60px;
+    background: rgb(9, 210, 236);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+.wrapper{
+    display: flex;
+    flex: 1;
+}
+.content{
+    flex: 1;
+    padding: 25px 55px;
+}
+.sidebar{
+    width: 230px;
+    background: rgb(99, 243, 32);
+}
+.sidebar ul{
+    list-style: none;
+    padding: 15px;
+    margin: 0;
+    padding-left: 0;
+}
+.sidebar li a{
+    display: flex;
+    padding: 14px 22px;
+    color: #ffffff;
+    text-decoration: none;
+    gap: 10px;
+}
+.sidebar li a:hover,
+.sidebar .active a{
+    background: rgb(30, 138, 26);
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th{
+    padding: 15px;
+    background-color: rgb(44, 197, 138);
+    color: white;
+}
+td{
+    padding: 1px 10px;
+
+}
+tbody tr:hover{
+    background-color: rgb(54, 180, 180);
+}
+.nomor{
+    width: 10%;
+}
+td.nomor{
+    text-align: center;
+}
+.aksi{
+    width: 30%;
+}
+td.aksi{
+    text-align: center;
+}
+.aksi .btn{
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-size: 14pt;
+    margin: 5px;
+}
+.btn-edit{
+    background-color: rgb(44, 255, 125);
+}
+.btn-edit:hover{
+    background-color: green;
+}
+.btn-hapus{
+    background-color: rgb(224, 24, 24);
+}
+.btn-hapus:hover{
+    background-color: rgb(148, 27, 27);
+}
+.btn-tambah{
+    background: rgb(32, 119, 153);
+    color: white;
+    border: 0px;
+    padding: 12px 45px;
+    border-radius: 8px;
+}
+.btn-tambah:hover{
+    background: rgb(32, 92, 116);
+}
+input{
+    width: 20%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 12pt;
+    margin-right: 15px;
+    margin-top: 12px;
+}
+.footer{
+    height: 60px;
+    background: rgb(9, 210, 236);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10pt;
+
+}
